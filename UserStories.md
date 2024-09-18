@@ -1,6 +1,5 @@
 # Sprint 1
 
-***
 ## "Sign in"
 
 **As a new user**,  
