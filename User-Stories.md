@@ -1,6 +1,7 @@
 # Sprint 1
-
-## "Sign in"
+**Clicking on the title of the user story will bring you to the associated issue**
+***
+## [""Creating an Account"](https://github.com/Johnny-Aldeb/Delivery-System/issues/1)
 
 **As a new user**,  
 **I want** to be able to create an account,  
@@ -78,7 +79,7 @@ Validation should be applied upon selecting and leaving each text field. If vali
 -  N/A
 
 ***
-## "Creating an Account"
+## ["Sign in"](https://github.com/Johnny-Aldeb/Delivery-System/issues/2)
 
 **As a new user**,  
 **I want** to be able to create an account,  
@@ -154,3 +155,4 @@ Validation should be applied upon selecting and leaving each text field. If vali
 
 ### Unit Tests
 -  N/A
+
