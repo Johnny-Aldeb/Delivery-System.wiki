@@ -1,5 +1,6 @@
 # Sprint 1
 
+***
 ## "Sign in"
 
 **As a new user**,  
@@ -77,6 +78,7 @@ Validation should be applied upon selecting and leaving each text field. If vali
 ### Unit Tests
 -  N/A
 
+***
 ## "Creating an Account"
 
 **As a new user**,  
