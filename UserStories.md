@@ -1,6 +1,6 @@
 # Sprint 1
 
-## ["Creating an Account"
+## ["Creating an Account"]
 
 **As a new user**,  
 **I want** to be able to create an account,  
