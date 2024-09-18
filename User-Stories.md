@@ -1,7 +1,7 @@
 # Sprint 1
 **Clicking on the title of the user story will bring you to the associated issue**
 ***
-## [""Creating an Account"](https://github.com/Johnny-Aldeb/Delivery-System/issues/1)
+## ["Creating an Account"](https://github.com/Johnny-Aldeb/Delivery-System/issues/1)
 
 **As a new user**,  
 **I want** to be able to create an account,  
