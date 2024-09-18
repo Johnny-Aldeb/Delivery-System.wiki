@@ -6,7 +6,7 @@
 **I want** to be able to create an account,  
 **So that I can** access the application with my own credentials and select between account types.
 
-## Description
+### Description
 
 Implement a form for creating an account. The form should be accessible via the route `/create-account` and should include the following fields and features:
 
@@ -21,7 +21,7 @@ Implement a form for creating an account. The form should be accessible via the 
 
 Validation should be applied upon selecting and leaving each text field. If validation fails, appropriate error messages should be displayed. Upon successful form submission, the user should be redirected to the homepage. Additionally, there should be a cancel button that clears the form when pressed.
 
-## Acceptance Criteria
+### Acceptance Criteria
 
 1. The `/create-account` route should render a form with the title "Create Account."
 2. The form includes a toggle button for selecting between "Driver" and "Customer."
@@ -30,7 +30,7 @@ Validation should be applied upon selecting and leaving each text field. If vali
 5. On successful form submission, the user is redirected to the homepage.
 6. There is a cancel button that clears the form when pressed.
 
-## Requirements
+### Requirements
 
 - **Route**:
   - The form should be accessible via the `/create-account` route.
@@ -55,7 +55,7 @@ Validation should be applied upon selecting and leaving each text field. If vali
 - **Cancel Button**:
   - Must clear all form fields when pressed.
 
-## Tasks
+### Tasks
 
 1. Create a route for `/create-account`.
 2. Develop a form with the title "Create Account."
@@ -67,12 +67,12 @@ Validation should be applied upon selecting and leaving each text field. If vali
 8. Implement form submission logic to redirect to the homepage.
 9. Add a cancel button to the form that clears all form fields when pressed.
 
-## Manual Tests
+### Manual Tests
 
 - **Test 1**: Navigate to `/create-account`, ensure the form title is "Create Account" and the toggle button for account type is present.
 - **Test 2**: Attempt to submit the form with missing or invalid data and verify appropriate error messages are shown.
 - **Test 3**: Fill out the form correctly and submit it, verifying that the user is redirected to the homepage.
 - **Test 4**: Press the cancel button and verify that all form fields are cleared.
 
-## Unit Tests
+### Unit Tests
 -  N/A
